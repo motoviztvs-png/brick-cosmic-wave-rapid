@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Hotel Krishna Palace Ambernath | Boutique Stay in MIDC",
+      "hasCanvas": false,
+      "bodyTextLen": 3905,
+      "bodyTextHash": "3beb6aef4e0fdcef3b230861d6cbea14b186c46388e453450dd40ecb0ec1d7d4",
+      "bodyTextPrefix": "Krishna Palace AMBERNATH STAY DINE EVENTS GALLERY HOTEL CONTACT ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Hotel Krishna Palace Ambernath | Boutique Stay in MIDC",
+      "hasCanvas": false,
+      "bodyTextLen": 3864,
+      "bodyTextHash": "66fa3aae59084a02837b2d3c8f166e279758ea0988ad5cf10d6794f12330a1cd",
+      "bodyTextPrefix": "Krishna Palace AMBERNATH AMBERNATH EAST · ADDITIONAL MIDC A quie",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

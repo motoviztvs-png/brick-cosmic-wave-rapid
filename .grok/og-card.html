@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    @font-face {
+      font-family: "Cinzel";
+      font-weight: 600;
+      src: url("og-fonts/cinzel-600.ttf") format("truetype");
+    }
+    @font-face {
+      font-family: "Cinzel";
+      font-weight: 700;
+      src: url("og-fonts/cinzel-700.ttf") format("truetype");
+    }
+    @font-face {
+      font-family: "Cormorant Garamond";
+      font-weight: 500;
+      font-style: italic;
+      src: url("og-fonts/cormorant-500i.ttf") format("truetype");
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+      background: #0c0b09;
+    }
+    .stage {
+      position: relative;
+      width: 1200px;
+      height: 630px;
+      background:
+        radial-gradient(ellipse 70% 55% at 50% 42%, #1a1610 0%, #0c0b09 72%),
+        #0c0b09;
+      color: #c4b08a;
+    }
+    .glow {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 42% 28% at 50% 46%, rgba(196,176,138,0.14), transparent 70%);
+      pointer-events: none;
+    }
+    .frame {
+      position: absolute;
+      inset: 36px 48px;
+      border: 1px solid rgba(196,176,138,0.55);
+      pointer-events: none;
+    }
+    .frame::after {
+      content: "";
+      position: absolute;
+      inset: 7px;
+      border: 1px solid rgba(196,176,138,0.22);
+    }
+    .corner {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      border-color: #c4b08a;
+      border-style: solid;
+      z-index: 2;
+    }
+    .corner.tl { top: 36px; left: 48px; border-width: 2px 0 0 2px; }
+    .corner.tr { top: 36px; right: 48px; border-width: 2px 2px 0 0; }
+    .corner.bl { bottom: 36px; left: 48px; border-width: 0 0 2px 2px; }
+    .corner.br { bottom: 36px; right: 48px; border-width: 0 2px 2px 0; }
+    .lockup {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -54%);
+      text-align: center;
+      width: 760px;
+    }
+    .mark {
+      width: 44px;
+      height: 52px;
+      margin: 0 auto 18px;
+      display: block;
+    }
+    .eyebrow {
+      font-family: "Cinzel", serif;
+      font-weight: 600;
+      font-size: 15px;
+      letter-spacing: 0.62em;
+      color: #f4efe6;
+      padding-left: 0.62em;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-family: "Cinzel", serif;
+      font-weight: 700;
+      font-size: 92px;
+      line-height: 0.92;
+      letter-spacing: 0.145em;
+      color: #c4b08a;
+      text-transform: uppercase;
+      font-kerning: none;
+    }
+    h1 span {
+      display: block;
+      padding-left: 0.145em;
+    }
+    .rule {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 22px auto 16px;
+      width: 340px;
+    }
+    .rule i {
+      display: block;
+      height: 1px;
+      flex: 1;
+      background: linear-gradient(90deg, transparent, #c4b08a, transparent);
+      opacity: 0.85;
+    }
+    .rule b {
+      width: 6px;
+      height: 6px;
+      transform: rotate(45deg);
+      background: #c4b08a;
+      flex: none;
+    }
+    .place {
+      font-family: "Cinzel", serif;
+      font-weight: 600;
+      font-size: 16px;
+      letter-spacing: 0.68em;
+      color: #f4efe6;
+      padding-left: 0.68em;
+    }
+    .colonnade {
+      position: absolute;
+      left: 80px;
+      right: 80px;
+      bottom: 48px;
+      height: 78px;
+      opacity: 0.38;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <div class="glow"></div>
+    <div class="frame"></div>
+    <div class="corner tl"></div>
+    <div class="corner tr"></div>
+    <div class="corner bl"></div>
+    <div class="corner br"></div>
+    <div class="lockup">
+      <svg class="mark" viewBox="0 0 32 38" aria-hidden="true">
+        <path fill="#c4b08a" d="M16 2.2c.4 0 .7.2.8.6l.4 1.2c2.6 1.4 5.8 5.2 5.8 10 0 3.4-2.2 5.6-7 5.6s-7-2.2-7-5.6c0-4.8 3.2-8.6 5.8-10l.4-1.2c.1-.4.4-.6.8-.6z"/>
+        <circle cx="16" cy="1.6" r="1.35" fill="#f4efe6"/>
+        <rect x="9" y="19.6" width="14" height="2.2" rx="0.4" fill="#c4b08a"/>
+        <rect x="11.2" y="22.4" width="9.6" height="2" rx="0.3" fill="#c4b08a"/>
+        <path fill="#0c0b09" d="M13.2 14.4h5.6v5.2h-5.6z"/>
+        <path fill="none" stroke="#f4efe6" stroke-width="0.9" d="M14.2 19.6v-4.2a1.8 1.8 0 0 1 3.6 0v4.2"/>
+      </svg>
+      <div class="eyebrow">HOTEL</div>
+      <h1><span>KRISHNA</span><span>PALACE</span></h1>
+      <div class="rule" aria-hidden="true"><i></i><b></b><i></i></div>
+      <div class="place">AMBERNATH</div>
+    </div>
+    <svg class="colonnade" viewBox="0 0 1040 78" preserveAspectRatio="none" aria-hidden="true">
+      <g fill="none" stroke="#c4b08a" stroke-width="1.6">
+        <path d="M20 78 V34 A84 84 0 0 1 188 34 V78"/>
+        <path d="M228 78 V28 A92 92 0 0 1 416 28 V78"/>
+        <path d="M456 78 V18 A104 104 0 0 1 584 18 V78"/>
+        <path d="M624 78 V28 A92 92 0 0 1 812 28 V78"/>
+        <path d="M852 78 V34 A84 84 0 0 1 1020 34 V78"/>
+      </g>
+    </svg>
+  </div>
+</body>
+</html>
